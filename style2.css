@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+body{
+    background: #fff;
+    display: grid;
+    justify-content: center;
+    margin-top: 300px;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    padding: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    border-radius: 20px;
+    background: skyblue;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+/* .wrapper{
+    height: 100%;
+    width: 100%;
+} */
+.h1{
+  margin-bottom: 15px;
+  display: grid;
+  text-align: center;
+  justify-content: center;
+}
+.h1 h1{
+    color: #fff;
+    transition: 0.5s ease;
+}
+h1:hover{
+    color: orange;
+}
+.input-group{
+    margin-bottom: 15px;
+}
+.input-group input{
+    height: 30px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    border-bottom: 1px solid #fff;
+    color: #fff;
+}
+::placeholder{
+    color: #fff;
+}
+.remember{
+    display: flex;
+    align-content: space-between ;
+    border-bottom: 15px;
+    justify-content: center;
+}
+.remember label{
+   margin: 5px;
+   color: white;
+}
+.remember p{
+    margin: 5px;
+    color: #fff;
+}
+.remember a{
+    text-decoration: none;
+    color: #fff;
+    transition: 0.5s ease;
+}
+.remember a:hover{
+    color: orange;
+}
+.btn{
+    margin: 15px;
+}
+.btn button{
+    height: 30px;
+    width: 100%;
+    margin-top: 15px;
+    color: white;
+    background: orange;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: 0.5s ease;
+    text-decoration: none;
+}
+button:hover{
+    color: orange;
+    background: white;
+}
